@@ -1,253 +1,388 @@
-# Kajal Lakra | Developer Portfolio
+<div align="center">
 
-[![Live Portfolio](https://img.shields.io/badge/Live-Portfolio-C6FF00?style=for-the-badge&logo=cloudflare&logoColor=black)](https://portfolio-v2.lakrakajal1671.workers.dev/)
-[![GitHub](https://img.shields.io/badge/GitHub-Kajal--lakra-181717?style=for-the-badge&logo=github)](https://github.com/Kajal-lakra)
-[![Deployment](https://img.shields.io/badge/Deployed%20on-Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://portfolio-v2.lakrakajal1671.workers.dev/)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D10,50:18251C,100:BAFF39&height=230&section=header&text=Kajal%20Lakra&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20AI%2FML%20%7C%20Research&descAlignY=58&descSize=18" width="100%" />
 
-> Building intelligent systems that matter.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=BAFF39&center=true&vCenter=true&width=600&lines=Building+intelligent+systems+that+matter.;Artificial+Intelligence+%26+Machine+Learning;From+research+ideas+to+practical+solutions." alt="Typing SVG" />
 
-## Overview
+<br/>
 
-A modern personal developer portfolio showcasing my technical skills,
-software engineering projects, research experience, internships,
-and achievements in Artificial Intelligence and Machine Learning.
+<a href="https://portfolio-v2.lakrakajal1671.workers.dev/">
+  <img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-BAFF39?style=for-the-badge&logo=googlechrome&logoColor=black" />
+</a>
+<a href="https://github.com/Kajal-lakra">
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-The portfolio combines a dark-themed interface, gradient typography,
-developer-inspired visual elements, and structured navigation to
-create a professional digital experience.
+<br/><br/>
 
-It represents my journey as a developer and researcher focused on
-transforming research ideas, machine learning models, and software
-concepts into practical solutions.
+![Deployment](https://img.shields.io/badge/Deployment-Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Live-BAFF39?style=flat-square)
+![Version](https://img.shields.io/badge/Portfolio-V2-80E8DC?style=flat-square)
 
-## Live Demo
+<p>
+  <b>Research. Engineering. Innovation.</b>
+</p>
 
-**Explore the portfolio:**
+</div>
 
-[https://portfolio-v2.lakrakajal1671.workers.dev/](https://portfolio-v2.lakrakajal1671.workers.dev/)
+---
 
-## Features
+## ⚡ Overview
 
-- Modern dark-themed user interface.
-- Gradient typography and glowing visual elements.
-- Developer-inspired code editor component.
-- Interactive visual elements and background effects.
-- Dedicated project showcase.
-- Research and professional experience sections.
-- Technical skills presentation.
-- Professional resume access.
-- GitHub, LinkedIn, and email integration.
-- Dedicated contact section.
-- Clean and structured navigation.
-- Cloudflare-based deployment.
+A modern developer portfolio designed to showcase my journey
+in **Artificial Intelligence, Machine Learning, Software Engineering,
+and Applied Research.**
 
-## Portfolio Sections
+Built around a dark, technology-inspired visual identity, the
+portfolio combines gradient typography, glowing visual elements,
+code-inspired components, and structured navigation to create
+a professional and engaging digital experience.
 
-| Section | Description |
-|---------|-------------|
-| Home | Professional introduction and developer identity |
-| About | Academic background and professional interests |
-| Work | Technical projects and research contributions |
-| Experience | Internships and practical experience |
-| Skills | Programming languages, frameworks, and tools |
-| Contact | Professional networking and communication |
-| Resume | Access to professional resume |
+> Transforming research ideas, machine learning models,
+> and software concepts into practical solutions.
 
-## Featured Projects
+### 🌐 Live Website
 
-### 01. Face Detection with Landmark Estimation
+**[portfolio-v2.lakrakajal1671.workers.dev](https://portfolio-v2.lakrakajal1671.workers.dev/)**
 
-A custom deep learning-based face detection and facial landmark
-estimation system developed using PyTorch.
+<!-- Uncomment after uploading your portfolio screenshot.
+<div align="center">
+  <img src="assets/portfolio-preview.png" width="100%" alt="Portfolio Preview"/>
+</div>
+-->
 
-- Facial detection and landmark localization.
-- Training using WIDER FACE and WFLW datasets.
-- Focus on challenging conditions such as lighting variations,
-  facial orientations, and small faces.
+---
 
-[View Project](https://github.com/Hello1803/Custom-FPN-FaceDetector)
+## ✨ Key Features
 
-### 02. Voice Pathology Detection
+<table>
+<tr>
+<td width="50%">
 
-A research-oriented machine learning and deep learning project
-focused on detecting voice disorders through acoustic signal analysis.
+### 🎨 Visual Experience
 
-- Audio preprocessing and feature extraction.
-- Machine learning and deep learning classification.
-- Voice pathology analysis using clinical voice datasets.
-- STM32-based real-time audio acquisition exploration.
+- Modern dark-themed interface
+- Neon gradient typography
+- Glowing background elements
+- Developer-inspired code editor
+- Minimal visual design
 
-### 03. Face Recognition System
+</td>
+<td width="50%">
 
-A deep learning-based facial recognition system using ResNet-18
-and ArcFace for generating discriminative facial embeddings
-and performing identity verification.
+### ⚙️ Functionality
 
-- Facial feature extraction.
-- Embedding-based identity recognition.
-- ArcFace-based training.
-- Real-world facial recognition applications.
+- Dedicated project showcase
+- Research and internship experience
+- Technical skills presentation
+- Professional resume access
+- Social and contact links
 
-[View Project](https://github.com/Hello1803/ResNet18-Face-Recognition)
+</td>
+</tr>
+</table>
 
-## Design Philosophy
+---
 
-The portfolio is designed around four core principles:
+## 👩‍💻 Behind the Portfolio
 
-- **Simplicity:** Clear navigation and organized information.
-- **Professional Identity:** A technology-focused visual design
-  that reflects my interests and technical background.
-- **Visual Experience:** Modern typography, contrast, gradient
-  colors, and developer-inspired interface elements.
-- **Content Focus:** Prioritizing projects, research, skills,
-  and practical experience.
+```python
+class KajalLakra:
 
-## About Me
+    def __init__(self):
+        self.role = "AI/ML Developer"
+        self.education = "B.Tech CSE (AI/ML)"
+        self.university = "Sarala Birla University"
+        self.graduation = 2027
 
-I am **Kajal Lakra**, a final-year B.Tech Computer Science and
-Engineering student specializing in Artificial Intelligence
-and Machine Learning at Sarala Birla University, Ranchi,
-graduating in 2027.
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Software Engineering",
+            "Cybersecurity",
+            "Applied Research"
+        ]
 
-My interests lie at the intersection of artificial intelligence,
-software engineering, cybersecurity, and applied research.
+        self.current_research = "Voice Pathology Detection"
+        self.achievement = "Smart India Hackathon 2024 Winner"
 
-I enjoy building intelligent systems that address real-world
-problems by combining research, experimentation, and software
-development.
+    def build(self, idea):
+        return idea + " → impact"
+```
 
-## Technical Interests
+I am a final-year Computer Science and Engineering student
+specializing in Artificial Intelligence and Machine Learning.
 
-- Artificial Intelligence and Machine Learning
-- Deep Learning
-- Computer Vision
-- Audio and Speech Signal Processing
-- Agentic AI Systems
-- Software Engineering
-- Cybersecurity and OSINT
-- Cloud Computing
-- Embedded Systems
-- Applied Research
+My work focuses on combining intelligent algorithms,
+research-driven experimentation, and software development
+to solve real-world problems.
 
-## Research Interests
+---
 
-My current research focuses on speech and voice disorder detection
-using machine learning and deep learning techniques.
+## 🚀 Featured Projects
 
-Key areas of exploration include:
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Voice pathology classification.
-- Acoustic feature extraction.
-- Audio signal processing.
-- Deep learning architectures.
-- Cross-domain model generalization.
-- Intelligent healthcare applications.
-- Robust machine learning systems.
+### 01 — Face Detection & Landmarks
 
-## Research and Internship Experience
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-BAFF39?style=flat-square)
 
-### BIT Mesra
+A custom deep learning-based face detection and facial
+landmark estimation system trained using WIDER FACE
+and WFLW datasets.
 
-Research experience in voice pathology detection using
-machine learning, deep learning, and audio signal processing.
+**Key areas:**
+- Face detection
+- Facial landmark localization
+- Challenging lighting conditions
+- Small-face detection
 
-### NIAMT Ranchi
+[Explore Repository →](https://github.com/Hello1803/Custom-FPN-FaceDetector)
 
-Research internship focused on real-time health detection
-using wearable technologies and machine learning.
+</td>
+<td width="50%" valign="top">
 
-### CID Ranchi
+### 02 — Face Recognition
 
-Cybersecurity internship involving cybercrime analysis,
-digital investigations, and data analysis.
+![ResNet](https://img.shields.io/badge/ResNet--18-80E8DC?style=flat-square)
+![ArcFace](https://img.shields.io/badge/ArcFace-BAFF39?style=flat-square)
 
-## Achievements
+A deep learning-based facial recognition system using
+ResNet-18 and ArcFace for discriminative facial embeddings
+and identity verification.
 
-### Smart India Hackathon 2024 – Winner
+**Key areas:**
+- Facial embeddings
+- Identity verification
+- Deep metric learning
+- Feature extraction
 
-Contributed to the development of **SHIVA**, an OSINT-based
-cybersecurity solution focused on identifying underground
-operators associated with Tor onion sites.
+[Explore Repository →](https://github.com/Hello1803/ResNet18-Face-Recognition)
 
-The project explored cybersecurity, open-source intelligence,
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+
+### 03 — Voice Pathology Detection
+
+![Research](https://img.shields.io/badge/Applied_Research-BAFF39?style=flat-square)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-80E8DC?style=flat-square)
+![Signal Processing](https://img.shields.io/badge/Signal_Processing-21262D?style=flat-square)
+
+A research-oriented project focused on identifying voice
+disorders through acoustic signal analysis, machine learning,
+and deep learning.
+
+**Key areas:**
+
+- Audio preprocessing and acoustic feature extraction
+- Machine learning and deep learning classification
+- Clinical voice dataset analysis
+- Cross-domain model generalization
+- STM32-based audio acquisition exploration
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Technical Arsenal
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js,html,css&theme=dark" />
+
+### Artificial Intelligence & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" />
+
+### Development & Cloud
+
+<img src="https://skillicons.dev/icons?i=git,github,flask,aws,cloudflare,vscode&theme=dark" />
+
+### Databases & Tools
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,linux&theme=dark" />
+
+</div>
+
+---
+
+## 🔬 Research Focus
+
+My current research explores speech and voice disorder detection
+using machine learning and deep learning.
+
+| Research Area | Focus |
+|:---|:---|
+| Voice Pathology | Detection and classification of voice disorders |
+| Signal Processing | Acoustic feature extraction and analysis |
+| Deep Learning | Intelligent classification architectures |
+| Cross-Domain Learning | Model robustness across different datasets |
+| Healthcare AI | Practical applications of machine learning in healthcare |
+
+---
+
+## 💼 Research & Professional Experience
+
+<table>
+<tr>
+<td width="25%"><b>BIT Mesra</b></td>
+<td>
+
+**Research Internship**
+
+Voice pathology detection, audio signal processing,
+machine learning and deep learning.
+
+</td>
+</tr>
+
+<tr>
+<td><b>NIAMT Ranchi</b></td>
+<td>
+
+**Research Internship**
+
+Real-time health detection using wearable technologies
+and machine learning.
+
+</td>
+</tr>
+
+<tr>
+<td><b>CID Ranchi</b></td>
+<td>
+
+**Cybersecurity Internship**
+
+Cybercrime data analysis, digital investigation support,
+and cybersecurity research.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🏆 Achievement
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/SMART_INDIA_HACKATHON_2024-WINNER-FFD700?style=for-the-badge&logo=hackaday&logoColor=black" />
+
+### SHIVA — OSINT-Based Cybersecurity Solution
+
+</div>
+
+Contributed to the development of **SHIVA**, a cybersecurity
+solution focused on identifying underground operators associated
+with Tor onion sites.
+
+The project combined open-source intelligence, cybersecurity,
 and investigative technologies to address real-world challenges.
 
-## Deployment
+---
 
-The portfolio is hosted using Cloudflare Workers, providing
-web-based access to the application.
+## 🧭 Portfolio Navigation
+
+| Section | What's Inside |
+|:---|:---|
+| 🏠 **Home** | Professional introduction and developer identity |
+| 👤 **About** | Academic background and technical interests |
+| 🚀 **Work** | Selected projects and research contributions |
+| 💼 **Experience** | Research and professional internships |
+| ⚡ **Skills** | Programming languages, frameworks and tools |
+| 📬 **Contact** | Professional networking and communication |
+| 📄 **Resume** | Professional resume access |
+
+---
+
+## ☁️ Deployment
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
+
+</div>
+
+The portfolio is deployed on Cloudflare Workers.
 
 | Property | Details |
-|----------|---------|
-| Hosting Platform | Cloudflare Workers |
-| Deployment Status | Live |
-| Application Type | Personal Developer Portfolio |
-| Accessibility | Public |
+|:---|:---|
+| Platform | Cloudflare Workers |
+| Environment | Production |
+| Status | Live |
+| Access | Public |
+| Portfolio Version | V2 |
 
-**Live URL:**
+**Live URL:** [Launch Portfolio ↗](https://portfolio-v2.lakrakajal1671.workers.dev/)
 
-https://portfolio-v2.lakrakajal1671.workers.dev/
+---
 
-## Development Roadmap
-
-Potential improvements for future versions include:
+## 📈 What's Next?
 
 - [ ] Expand the project showcase.
-- [ ] Add SPARK – AI-powered placement preparation platform.
-- [ ] Add SantaShield AI – AWS-based Secret Santa system.
-- [ ] Integrate interactive project demonstrations.
+- [ ] Add SPARK — AI-powered placement preparation platform.
+- [ ] Add SantaShield AI — AWS-based Secret Santa system.
+- [ ] Introduce interactive project demonstrations.
 - [ ] Add a dedicated research and publications section.
-- [ ] Improve accessibility and keyboard navigation.
-- [ ] Optimize website performance.
+- [ ] Improve accessibility and performance.
 - [ ] Enhance mobile browsing experience.
-- [ ] Add downloadable project documentation.
-- [ ] Improve search engine optimization.
 
-## Project Objectives
+---
 
-- Establish a professional online presence.
-- Showcase technical projects and practical experience.
-- Present research interests and academic achievements.
-- Demonstrate software development capabilities.
-- Create opportunities for professional networking,
-  research collaboration, and career development.
+## 🤝 Let's Connect
 
-## Connect With Me
+<div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Kajal--lakra-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kajal-lakra)
+<a href="https://portfolio-v2.lakrakajal1671.workers.dev/">
+  <img src="https://img.shields.io/badge/Portfolio-BAFF39?style=for-the-badge&logo=googlechrome&logoColor=black" />
+</a>
+<a href="https://github.com/Kajal-lakra">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-[![Portfolio](https://img.shields.io/badge/Website-Portfolio-C6FF00?style=for-the-badge&logo=cloudflare&logoColor=black)](https://portfolio-v2.lakrakajal1671.workers.dev/)
+<br/><br/>
 
-LinkedIn and email contact information are available
-through the live portfolio website.
+<b>Kajal Lakra</b>
 
-## Author
+B.Tech Computer Science & Engineering — AI/ML
 
-**Kajal Lakra**
+Sarala Birla University, Ranchi | 2023–2027
 
-B.Tech Computer Science and Engineering (AI/ML)
+<i>Open to research collaborations and software development opportunities.</i>
 
-Sarala Birla University, Ranchi, India
+</div>
 
-Batch: 2023–2027
+---
 
 ## Copyright
 
 Copyright © 2026 Kajal Lakra. All rights reserved.
 
-The portfolio design, personal content, and original source code
-may not be reproduced, redistributed, or modified without prior
-permission from the author, except as permitted by applicable law.
+The original portfolio design, personal content, and source code
+are not distributed under an open-source license.
 
-Third-party libraries and referenced projects remain subject to
-their respective licenses.
+Third-party libraries and referenced projects remain subject
+to their respective licenses.
 
----
+<div align="center">
 
-<p align="center">
-  <b>Building intelligent systems that matter.</b>
-</p>
+<br/>
 
-<p align="center">
-  Designed and developed by Kajal Lakra
-</p>
+**Building intelligent systems that matter.**
+
+<sub>Designed & Developed by Kajal Lakra</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D10,50:18251C,100:BAFF39&height=120&section=footer" width="100%" />
+
+</div>
